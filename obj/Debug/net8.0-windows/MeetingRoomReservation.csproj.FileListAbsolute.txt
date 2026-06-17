@@ -1,0 +1,14 @@
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\bin\Debug\net8.0-windows\MeetingRoomReservation.exe
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\bin\Debug\net8.0-windows\MeetingRoomReservation.dll
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.AssemblyInfo.cs
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.dll
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\refint\MeetingRoomReservation.dll
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.pdb
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\bin\Debug\net8.0-windows\MeetingRoomReservation.deps.json
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\bin\Debug\net8.0-windows\MeetingRoomReservation.runtimeconfig.json
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\bin\Debug\net8.0-windows\MeetingRoomReservation.pdb
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\MeetingRoomReservation.genruntimeconfig.cache
+C:\Users\HP\Documents\AI TOOLS\Event Driven\Hotel room Reservation\MeetingRoomReservation\obj\Debug\net8.0-windows\ref\MeetingRoomReservation.dll
